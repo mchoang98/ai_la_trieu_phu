@@ -1,0 +1,67 @@
+Câu hỏi: Câu nào là cách khai báo biến đúng trong Python?
+A: x := 5
+B: int x = 5
+C: x = 5
+D: var x = 5
+Đáp án: C
+
+Câu hỏi: Tên biến nào sau đây là hợp lệ trong Python?
+A: 1st_name
+B: first-name
+C: first_name
+D: @name
+Đáp án: C
+
+Câu hỏi: Python có phân biệt chữ hoa và chữ thường trong tên biến không?
+A: Có
+B: Không
+Đáp án: A
+
+Câu hỏi: Biến nào sau đây KHÔNG hợp lệ trong Python?
+A: name
+B: my_var
+C: class
+D: _score
+Đáp án: C
+
+Câu hỏi: Kết quả của phép gán `a = 3` sau đó `a = a + 2` là gì?
+A: 3
+B: 2
+C: 5
+D: Lỗi
+Đáp án: C
+
+Câu hỏi: Câu nào là cách gán nhiều biến cùng lúc?
+A: x = y = z = 0
+B: int x, y, z = 0
+C: x := y := z := 0
+D: let x = y = z = 0
+Đáp án: A
+
+Câu hỏi: Gán `x, y = 5, 10` sau đó `x += y` thì `x` bằng bao nhiêu?
+A: 5
+B: 10
+C: 15
+D: Lỗi
+Đáp án: C
+
+Câu hỏi: Biến có thể bắt đầu bằng ký tự nào?
+A: Số
+B: Dấu gạch ngang
+C: Chữ cái hoặc dấu gạch dưới
+D: Ký hiệu đặc biệt
+Đáp án: C
+
+Câu hỏi: Kết quả của `a = 2; b = a * 3` thì `b` là bao nhiêu?
+A: 2
+B: 3
+C: 5
+D: 6
+Đáp án: D
+
+Câu hỏi: Câu nào gán giá trị 10 cho biến `score`?
+A: score := 10
+B: 10 = score
+C: score = 10
+D: let score = 10
+Đáp án: C

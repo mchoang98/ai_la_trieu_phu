@@ -1,0 +1,69 @@
+Câu hỏi: Python được tạo bởi ai?
+A: Guido van Rossum
+B: James Gosling
+C: Dennis Ritchie
+D: Bjarne Stroustrup
+Đáp án: A
+
+Câu hỏi: Python được phát hành lần đầu tiên vào năm nào?
+A: 1989
+B: 1991
+C: 1995
+D: 2000
+Đáp án: B
+
+Câu hỏi: Python là ngôn ngữ thông dịch hay biên dịch?
+A: Biên dịch
+B: Thông dịch
+C: Cả hai
+D: Không phải
+Đáp án: B
+
+Câu hỏi: Đuôi mở rộng của tệp Python là gì?
+A: .py
+B: .java
+C: .cpp
+D: .txt
+Đáp án: A
+
+Câu hỏi: Python phù hợp với mô hình lập trình nào?
+A: Hướng đối tượng
+B: Hàm
+C: Script
+D: Tất cả đều đúng
+Đáp án: D
+
+Câu hỏi: Python có phải là mã nguồn mở không?
+A: Có
+B: Không
+C: Chỉ dùng cho giáo dục
+D: Chỉ miễn phí bản cơ bản
+Đáp án: A
+
+Câu hỏi: Tại sao Python được ưa chuộng?
+A: Cú pháp đơn giản
+B: Cộng đồng mạnh
+C: Hỗ trợ nhiều thư viện
+D: Tất cả đều đúng
+Đáp án: D
+
+Câu hỏi: Python có thể dùng cho?
+A: Phân tích dữ liệu
+B: Lập trình web
+C: Trí tuệ nhân tạo
+D: Tất cả đều đúng
+Đáp án: D
+
+Câu hỏi: Python được viết bằng ngôn ngữ nào?
+A: C
+B: Python
+C: Java
+D: Rust
+Đáp án: A
+
+Câu hỏi: Đâu là trình thông dịch Python phổ biến?
+A: PyPy
+B: CPython
+C: Jython
+D: IronPython
+Đáp án: B

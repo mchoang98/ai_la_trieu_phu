@@ -1,0 +1,69 @@
+Câu hỏi: Kiểu dữ liệu nào dùng để lưu số nguyên?
+A: str
+B: int
+C: float
+D: bool
+Đáp án: B
+
+Câu hỏi: Kết quả của type("hello") là gì?
+A: str
+B: int
+C: bool
+D: list
+Đáp án: A
+
+Câu hỏi: True và False là kiểu dữ liệu gì?
+A: int
+B: str
+C: bool
+D: float
+Đáp án: C
+
+Câu hỏi: Biểu thức 3.14 là kiểu dữ liệu gì?
+A: float
+B: int
+C: str
+D: complex
+Đáp án: A
+
+Câu hỏi: Hàm `type()` dùng để làm gì?
+A: Chuyển kiểu dữ liệu
+B: Xác định kiểu dữ liệu
+C: Nhập dữ liệu
+D: Xuất dữ liệu
+Đáp án: B
+
+Câu hỏi: Hàm `str(123)` trả về kết quả gì?
+A: 123
+B: "123"
+C: [1,2,3]
+D: '1' + '2' + '3'
+Đáp án: B
+
+Câu hỏi: Hàm `int("7")` trả về kiểu gì?
+A: float
+B: str
+C: int
+D: bool
+Đáp án: C
+
+Câu hỏi: Hàm `bool(0)` trả về giá trị gì?
+A: True
+B: False
+C: None
+D: 0
+Đáp án: B
+
+Câu hỏi: Hàm `float("3.5")` trả về gì?
+A: Lỗi
+B: "3.5"
+C: 3.5
+D: 3,5
+Đáp án: C
+
+Câu hỏi: Biểu thức `"5" + "3"` trả về gì?
+A: 8
+B: 53
+C: "53"
+D: Lỗi
+Đáp án: C
